@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23T14:45:00.023251+00:00",
+  "updated": "2026-11-30T20:56:47.892496+00:00",
   "men": [
     {
       "id": 13,
@@ -154,8 +154,21 @@
       "order": 2,
       "a": "Renga SST Sportur Gmina Łańcut",
       "b": "Akademia TKF",
-      "score": null,
-      "time": "13:00"
+      "score": [
+        2,
+        0
+      ],
+      "time": "13:00",
+      "sets": [
+        [
+          25,
+          16
+        ],
+        [
+          25,
+          17
+        ]
+      ]
     },
     {
       "id": 32,
@@ -164,8 +177,25 @@
       "order": 6,
       "a": "Lucky Losers",
       "b": "Pod Rozbrykanym Kucykiem",
-      "score": null,
-      "time": "17:00"
+      "score": [
+        1,
+        2
+      ],
+      "time": "17:00",
+      "sets": [
+        [
+          20,
+          25
+        ],
+        [
+          27,
+          25
+        ],
+        [
+          11,
+          15
+        ]
+      ]
     },
     {
       "id": 33,
@@ -174,8 +204,25 @@
       "order": 5,
       "a": "Orły",
       "b": "Zmarnowany Potencjał",
-      "score": null,
-      "time": "16:00"
+      "score": [
+        2,
+        1
+      ],
+      "time": "16:00",
+      "sets": [
+        [
+          25,
+          21
+        ],
+        [
+          23,
+          25
+        ],
+        [
+          15,
+          11
+        ]
+      ]
     },
     {
       "id": 34,
@@ -184,8 +231,25 @@
       "order": 4,
       "a": "Young Boys",
       "b": "„Na Ketonalu” Żołynia",
-      "score": null,
-      "time": "15:00"
+      "score": [
+        1,
+        2
+      ],
+      "time": "15:00",
+      "sets": [
+        [
+          18,
+          25
+        ],
+        [
+          25,
+          23
+        ],
+        [
+          11,
+          15
+        ]
+      ]
     },
     {
       "id": 35,
@@ -194,8 +258,21 @@
       "order": 3,
       "a": "NoName",
       "b": "Sparta Wydrze",
-      "score": null,
-      "time": "14:00"
+      "score": [
+        0,
+        2
+      ],
+      "time": "14:00",
+      "sets": [
+        [
+          22,
+          25
+        ],
+        [
+          22,
+          25
+        ]
+      ]
     },
     {
       "id": 36,
@@ -204,8 +281,21 @@
       "order": 1,
       "a": "Oldboys",
       "b": "Street Warriors",
-      "score": null,
-      "time": "12:00"
+      "score": [
+        0,
+        2
+      ],
+      "time": "12:00",
+      "sets": [
+        [
+          18,
+          25
+        ],
+        [
+          20,
+          25
+        ]
+      ]
     },
     {
       "id": 1,
@@ -215,7 +305,8 @@
       "a": "Akademia TKF",
       "b": "Oldboys",
       "score": null,
-      "sets": null
+      "sets": null,
+      "time": "12:00"
     },
     {
       "id": 2,
@@ -225,37 +316,41 @@
       "a": "Sparta Wydrze",
       "b": "Street Warriors",
       "score": null,
-      "sets": null
+      "sets": null,
+      "time": "17:30"
     },
     {
       "id": 3,
       "round": 3,
       "date": "2026-12-06",
-      "order": 2,
+      "order": 1,
       "a": "NoName",
       "b": "Young Boys",
       "score": null,
-      "sets": null
+      "sets": null,
+      "time": "10:00"
     },
     {
       "id": 4,
       "round": 3,
       "date": "2026-12-06",
-      "order": 1,
+      "order": 5,
       "a": "Zmarnowany Potencjał",
       "b": "„Na Ketonalu” Żołynia",
       "score": null,
-      "sets": null
+      "sets": null,
+      "time": "14:00"
     },
     {
       "id": 5,
       "round": 3,
       "date": "2026-12-06",
-      "order": 5,
+      "order": 2,
       "a": "Orły",
       "b": "Lucky Losers",
       "score": null,
-      "sets": null
+      "sets": null,
+      "time": "11:00"
     },
     {
       "id": 6,
@@ -265,7 +360,8 @@
       "a": "Renga SST Sportur Gmina Łańcut",
       "b": "Pod Rozbrykanym Kucykiem",
       "score": null,
-      "sets": null
+      "sets": null,
+      "time": "13:00"
     },
     {
       "id": 19,
@@ -708,8 +804,20 @@
       "order": 2,
       "a": "Akademia TKF II",
       "b": "RS Gold Team Sieniawa",
-      "score": null,
-      "sets": null,
+      "score": [
+        0,
+        2
+      ],
+      "sets": [
+        [
+          4,
+          25
+        ],
+        [
+          2,
+          25
+        ]
+      ],
       "time": "11:00"
     },
     {
@@ -719,8 +827,20 @@
       "order": 1,
       "a": "Same ASSY",
       "b": "Akademia TKF",
-      "score": null,
-      "sets": null,
+      "score": [
+        2,
+        0
+      ],
+      "sets": [
+        [
+          25,
+          15
+        ],
+        [
+          25,
+          15
+        ]
+      ],
       "time": "10:00"
     },
     {
@@ -839,6 +959,13 @@
       },
       "2": {
         "entryTime": "09:30"
+      },
+      "3": {
+        "breakBefore": {
+          "matchId": 2,
+          "title": "Przerwa w rozgrywkach RLS",
+          "text": "Po meczu o 14:00 na hali odbędzie się mecz II ligi podkarpackiej. Wznowienie RLS o 17:30."
+        }
       }
     },
     "women": {

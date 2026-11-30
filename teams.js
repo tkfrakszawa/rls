@@ -1,4 +1,7 @@
 const teamLogos = {
+  "Street Warriors": "assets/street-warriors.webp",
+  "„Na Ketonalu” Żołynia": "assets/na-ketonalu.webp",
+  "Lucky Losers": "assets/lucky-losers.webp",
   "Renga SST Sportur Gmina Łańcut": "assets/renga-transparent.webp",
   "Same ASSY": "assets/same-assy-transparent.webp",
   "Sparta Wydrze": "assets/sparta-wydrze.webp",
