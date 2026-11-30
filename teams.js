@@ -1,4 +1,5 @@
 const teamLogos = {
+  "Orły": "assets/orly.webp",
   "Street Warriors": "assets/street-warriors.webp",
   "„Na Ketonalu” Żołynia": "assets/na-ketonalu.webp",
   "Lucky Losers": "assets/lucky-losers.webp",
