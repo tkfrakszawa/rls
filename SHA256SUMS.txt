@@ -1,0 +1,2 @@
+d2ba61ac0ea7627f18964e34a649cbd8c5aa7d7fec6399ca95491ce51a4e234a  release/data/league.json
+d2ba61ac0ea7627f18964e34a649cbd8c5aa7d7fec6399ca95491ce51a4e234a  release/public/data.json
