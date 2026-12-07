@@ -1,0 +1,28 @@
+.upcoming-league {
+  --accent: #ff786b;
+  --group-heading: #321b3c;
+  --row-background: #180e33;
+  --row-alternate: #271535;
+  overflow: hidden;
+  border-radius: 8px 8px 0 0;
+}
+.upcoming-league + .upcoming-league { margin-top: 14px; }
+.upcoming-league[data-competition="women"] {
+  --accent: #ff4898;
+  --group-heading: #441539;
+  --row-background: #2a0d30;
+  --row-alternate: #371137;
+}
+.upcoming-league h3 {
+  margin: 0;
+  padding: 11px 15px;
+  color: var(--accent);
+  background: var(--group-heading);
+  border-left: 3px solid var(--accent);
+  font-size: 14px;
+  line-height: 1.3;
+}
+.upcoming-league .mini-match { background: var(--row-background); }
+.upcoming-league .mini-match:nth-of-type(even) { background: var(--row-alternate); }
+.upcoming-league[data-competition="women"] .mini-match { border-left: 3px solid var(--accent); }
+.upcoming-league .mini-score b { color: var(--accent); }

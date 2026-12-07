@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:31:25.120827+00:00",
+  "updated": "2026-12-07T21:06:50.231920+00:00",
   "men": [
     {
       "id": 13,
@@ -447,19 +447,21 @@
       "id": 19,
       "round": 4,
       "date": "2026-12-13",
-      "order": 1,
+      "order": 2,
       "a": "Zmarnowany Potencjał",
       "b": "Akademia TKF",
-      "score": null
+      "score": null,
+      "time": "14:00"
     },
     {
       "id": 20,
       "round": 4,
       "date": "2026-12-13",
-      "order": 2,
+      "order": 6,
       "a": "Young Boys",
       "b": "Lucky Losers",
-      "score": null
+      "score": null,
+      "time": "18:00"
     },
     {
       "id": 21,
@@ -468,16 +470,18 @@
       "order": 3,
       "a": "Renga SST Sportur Gmina Łańcut",
       "b": "Sparta Wydrze",
-      "score": null
+      "score": null,
+      "time": "15:00"
     },
     {
       "id": 22,
       "round": 4,
       "date": "2026-12-13",
-      "order": 4,
+      "order": 1,
       "a": "Oldboys",
       "b": "Pod Rozbrykanym Kucykiem",
-      "score": null
+      "score": null,
+      "time": "13:00"
     },
     {
       "id": 23,
@@ -486,16 +490,18 @@
       "order": 5,
       "a": "Orły",
       "b": "Street Warriors",
-      "score": null
+      "score": null,
+      "time": "17:00"
     },
     {
       "id": 24,
       "round": 4,
       "date": "2026-12-13",
-      "order": 6,
+      "order": 4,
       "a": "NoName",
       "b": "„Na Ketonalu” Żołynia",
-      "score": null
+      "score": null,
+      "time": "16:00"
     },
     {
       "id": 25,
@@ -924,64 +930,97 @@
       "time": "10:00"
     },
     {
+      "id": 1002,
+      "round": 2,
+      "date": "2026-12-13",
+      "order": 1,
+      "a": "RS Gold Team Sieniawa",
+      "b": "Same ASSY",
+      "score": null,
+      "sets": null,
+      "time": "10:00"
+    },
+    {
       "id": 1003,
       "round": 2,
       "date": "2026-12-13",
-      "order": 1,
+      "order": 2,
       "a": "Akademia TKF",
       "b": "RS Gold Team Sieniawa",
       "score": null,
-      "sets": null
+      "sets": null,
+      "time": "11:00"
+    },
+    {
+      "id": 1013,
+      "a": "Akademia TKF II",
+      "b": "Metafenki",
+      "score": null,
+      "sets": null,
+      "round": 2,
+      "date": "2026-12-13",
+      "order": 3,
+      "time": "12:00"
     },
     {
       "id": 1004,
-      "round": 2,
-      "date": "2026-12-13",
-      "order": 2,
-      "a": "Akademia TKF II",
-      "b": "Same ASSY",
-      "score": null,
-      "sets": null
-    },
-    {
-      "id": 1001,
       "round": 3,
       "date": "2027-01-10",
       "order": 1,
       "a": "Akademia TKF II",
-      "b": "Akademia TKF",
-      "score": null,
-      "sets": null
-    },
-    {
-      "id": 1002,
-      "round": 3,
-      "date": "2027-01-10",
-      "order": 2,
-      "a": "RS Gold Team Sieniawa",
       "b": "Same ASSY",
       "score": null,
       "sets": null
     },
     {
       "id": 1011,
-      "round": 4,
-      "date": "2027-01-17",
-      "order": 1,
+      "round": 3,
+      "date": "2027-01-10",
+      "order": 2,
       "a": "RS Gold Team Sieniawa",
       "b": "Akademia TKF II",
       "score": null,
       "sets": null
     },
     {
+      "id": 1014,
+      "a": "Akademia TKF",
+      "b": "Metafenki",
+      "score": null,
+      "sets": null,
+      "round": 3,
+      "date": "2027-01-10",
+      "order": 3
+    },
+    {
       "id": 1012,
       "round": 4,
       "date": "2027-01-17",
-      "order": 2,
+      "order": 1,
       "a": "Akademia TKF",
       "b": "Same ASSY",
       "score": null,
       "sets": null
+    },
+    {
+      "id": 1008,
+      "round": 4,
+      "date": "2027-01-17",
+      "order": 2,
+      "a": "Same ASSY",
+      "b": "RS Gold Team Sieniawa",
+      "score": null,
+      "sets": null
+    },
+    {
+      "id": 1015,
+      "a": "Metafenki",
+      "b": "Akademia TKF II",
+      "score": null,
+      "sets": null,
+      "round": 4,
+      "date": "2027-01-17",
+      "order": 3
     },
     {
       "id": 1009,
@@ -994,32 +1033,82 @@
       "sets": null
     },
     {
+      "id": 1016,
+      "a": "Metafenki",
+      "b": "Akademia TKF",
+      "score": null,
+      "sets": null,
+      "round": 5,
+      "date": "2027-02-07",
+      "order": 2
+    },
+    {
       "id": 1010,
       "round": 5,
       "date": "2027-02-07",
-      "order": 2,
+      "order": 3,
       "a": "Same ASSY",
       "b": "Akademia TKF II",
       "score": null,
       "sets": null
     },
     {
+      "id": 1017,
+      "a": "Metafenki",
+      "b": "RS Gold Team Sieniawa",
+      "score": null,
+      "sets": null,
+      "round": 6,
+      "date": "2027-02-21",
+      "order": 1
+    },
+    {
+      "id": 1018,
+      "a": "Same ASSY",
+      "b": "Metafenki",
+      "score": null,
+      "sets": null,
+      "round": 6,
+      "date": "2027-02-21",
+      "order": 2
+    },
+    {
       "id": 1007,
       "round": 6,
       "date": "2027-02-21",
-      "order": 1,
+      "order": 3,
       "a": "Akademia TKF",
       "b": "Akademia TKF II",
       "score": null,
       "sets": null
     },
     {
-      "id": 1008,
-      "round": 6,
-      "date": "2027-02-21",
-      "order": 2,
-      "a": "Same ASSY",
-      "b": "RS Gold Team Sieniawa",
+      "id": 1019,
+      "a": "RS Gold Team Sieniawa",
+      "b": "Metafenki",
+      "score": null,
+      "sets": null,
+      "round": 7,
+      "date": "2027-02-28",
+      "order": 1
+    },
+    {
+      "id": 1020,
+      "a": "Metafenki",
+      "b": "Same ASSY",
+      "score": null,
+      "sets": null,
+      "round": 7,
+      "date": "2027-02-28",
+      "order": 2
+    },
+    {
+      "id": 1001,
+      "round": 7,
+      "date": "2027-02-28",
+      "order": 3,
+      "a": "Akademia TKF II",
+      "b": "Akademia TKF",
       "score": null,
       "sets": null
     }
@@ -1061,9 +1150,10 @@
       "Akademia TKF II",
       "RS Gold Team Sieniawa",
       "Same ASSY",
-      "Akademia TKF"
+      "Akademia TKF",
+      "Metafenki"
     ],
-    "note": "Kolejki chronologiczne; w źródle 10.01 i 17.01 oznaczone jako 4."
+    "note": "Terminarz pięciu drużyn zatwierdzony przez organizatora."
   },
   "finalsConfig": {
     "women": {
