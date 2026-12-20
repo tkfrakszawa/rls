@@ -1,63 +1,59 @@
 {
   "schema_version": "tkf.rls.site-change-set/v1",
-  "source_workbook_sha256": "f28f749526d8b82413b75afd71d341f9688fb5bbccb229cc91bfadbe00889419",
+  "source_workbook_sha256": "d41cb328cebc8ac179859c536c0d2b98838d5c8ff6112a5813cda686bcd7e626",
   "regular_matches": [
     {
-      "match_id": "M-19",
+      "match_id": "M-25",
       "changes": {
         "score": {
           "before": null,
           "after": [
-            2,
-            0
+            0,
+            2
           ]
         },
         "sets": {
           "before": null,
           "after": [
             [
-              25,
-              12
-            ],
-            [
-              25,
-              22
-            ]
-          ]
-        }
-      }
-    },
-    {
-      "match_id": "M-20",
-      "changes": {
-        "score": {
-          "before": null,
-          "after": [
-            2,
-            1
-          ]
-        },
-        "sets": {
-          "before": null,
-          "after": [
-            [
-              12,
+              8,
               25
             ],
             [
-              25,
-              20
-            ],
-            [
-              15,
-              9
+              20,
+              25
             ]
           ]
         }
       }
     },
     {
-      "match_id": "M-21",
+      "match_id": "M-26",
+      "changes": {
+        "score": {
+          "before": null,
+          "after": [
+            0,
+            2
+          ]
+        },
+        "sets": {
+          "before": null,
+          "after": [
+            [
+              13,
+              25
+            ],
+            [
+              14,
+              25
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "match_id": "M-27",
       "changes": {
         "score": {
           "before": null,
@@ -74,7 +70,7 @@
               25
             ],
             [
-              17,
+              11,
               25
             ]
           ]
@@ -82,7 +78,7 @@
       }
     },
     {
-      "match_id": "M-22",
+      "match_id": "M-28",
       "changes": {
         "score": {
           "before": null,
@@ -96,176 +92,48 @@
           "after": [
             [
               25,
-              23
-            ],
-            [
-              15,
-              25
-            ],
-            [
-              16,
               18
-            ]
-          ]
-        }
-      }
-    },
-    {
-      "match_id": "M-23",
-      "changes": {
-        "score": {
-          "before": null,
-          "after": [
-            0,
-            2
-          ]
-        },
-        "sets": {
-          "before": null,
-          "after": [
+            ],
             [
-              21,
+              23,
               25
             ],
             [
-              15,
-              25
+              13,
+              15
             ]
           ]
-        }
-      }
-    },
-    {
-      "match_id": "M-24",
-      "changes": {
-        "score": {
-          "before": null,
-          "after": [
-            2,
-            0
-          ]
-        },
-        "sets": {
-          "before": null,
-          "after": [
-            [
-              25,
-              21
-            ],
-            [
-              25,
-              19
-            ]
-          ]
-        }
-      }
-    },
-    {
-      "match_id": "M-25",
-      "changes": {
-        "order": {
-          "before": 1,
-          "after": 4
-        },
-        "time": {
-          "before": null,
-          "after": "13:00"
-        }
-      }
-    },
-    {
-      "match_id": "M-26",
-      "changes": {
-        "order": {
-          "before": 2,
-          "after": 5
-        },
-        "time": {
-          "before": null,
-          "after": "14:00"
-        }
-      }
-    },
-    {
-      "match_id": "M-27",
-      "changes": {
-        "order": {
-          "before": 3,
-          "after": 1
-        },
-        "time": {
-          "before": null,
-          "after": "10:00"
-        }
-      }
-    },
-    {
-      "match_id": "M-28",
-      "changes": {
-        "order": {
-          "before": 4,
-          "after": 6
-        },
-        "time": {
-          "before": null,
-          "after": "17:30"
         }
       }
     },
     {
       "match_id": "M-29",
       "changes": {
-        "order": {
-          "before": 5,
-          "after": 3
-        },
-        "time": {
+        "score": {
           "before": null,
-          "after": "12:00"
+          "after": [
+            0,
+            2
+          ]
+        },
+        "sets": {
+          "before": null,
+          "after": [
+            [
+              17,
+              25
+            ],
+            [
+              22,
+              25
+            ]
+          ]
         }
       }
     },
     {
       "match_id": "M-30",
       "changes": {
-        "order": {
-          "before": 6,
-          "after": 2
-        },
-        "time": {
-          "before": null,
-          "after": "11:00"
-        }
-      }
-    },
-    {
-      "match_id": "K-1002",
-      "changes": {
-        "score": {
-          "before": null,
-          "after": [
-            2,
-            0
-          ]
-        },
-        "sets": {
-          "before": null,
-          "after": [
-            [
-              25,
-              7
-            ],
-            [
-              25,
-              5
-            ]
-          ]
-        }
-      }
-    },
-    {
-      "match_id": "K-1003",
-      "changes": {
         "score": {
           "before": null,
           "after": [
@@ -277,36 +145,11 @@
           "before": null,
           "after": [
             [
-              6,
+              16,
               25
             ],
             [
-              6,
-              25
-            ]
-          ]
-        }
-      }
-    },
-    {
-      "match_id": "K-1013",
-      "changes": {
-        "score": {
-          "before": null,
-          "after": [
-            0,
-            2
-          ]
-        },
-        "sets": {
-          "before": null,
-          "after": [
-            [
-              5,
-              25
-            ],
-            [
-              17,
+              22,
               25
             ]
           ]
@@ -316,250 +159,6 @@
   ],
   "playoffs": [],
   "standings_before": {
-    "men": [
-      {
-        "team": "Orły",
-        "played": 3,
-        "wins": 3,
-        "points": 8,
-        "sets": [
-          6,
-          1
-        ],
-        "small": [
-          163,
-          113
-        ]
-      },
-      {
-        "team": "Street Warriors",
-        "played": 3,
-        "wins": 3,
-        "points": 8,
-        "sets": [
-          6,
-          1
-        ],
-        "small": [
-          163,
-          126
-        ]
-      },
-      {
-        "team": "Sparta Wydrze",
-        "played": 3,
-        "wins": 2,
-        "points": 7,
-        "sets": [
-          5,
-          2
-        ],
-        "small": [
-          160,
-          133
-        ]
-      },
-      {
-        "team": "Young Boys",
-        "played": 3,
-        "wins": 2,
-        "points": 7,
-        "sets": [
-          5,
-          2
-        ],
-        "small": [
-          157,
-          141
-        ]
-      },
-      {
-        "team": "Pod Rozbrykanym Kucykiem",
-        "played": 3,
-        "wins": 2,
-        "points": 6,
-        "sets": [
-          5,
-          3
-        ],
-        "small": [
-          182,
-          164
-        ]
-      },
-      {
-        "team": "Oldboys",
-        "played": 3,
-        "wins": 2,
-        "points": 5,
-        "sets": [
-          4,
-          3
-        ],
-        "small": [
-          154,
-          153
-        ]
-      },
-      {
-        "team": "Renga SST Sportur Gmina Łańcut",
-        "played": 3,
-        "wins": 1,
-        "points": 3,
-        "sets": [
-          2,
-          4
-        ],
-        "small": [
-          113,
-          133
-        ]
-      },
-      {
-        "team": "„Na Ketonalu” Żołynia",
-        "played": 3,
-        "wins": 1,
-        "points": 3,
-        "sets": [
-          3,
-          5
-        ],
-        "small": [
-          138,
-          159
-        ]
-      },
-      {
-        "team": "Zmarnowany Potencjał",
-        "played": 3,
-        "wins": 1,
-        "points": 3,
-        "sets": [
-          3,
-          5
-        ],
-        "small": [
-          138,
-          164
-        ]
-      },
-      {
-        "team": "NoName",
-        "played": 3,
-        "wins": 1,
-        "points": 2,
-        "sets": [
-          2,
-          5
-        ],
-        "small": [
-          158,
-          170
-        ]
-      },
-      {
-        "team": "Lucky Losers",
-        "played": 3,
-        "wins": 0,
-        "points": 2,
-        "sets": [
-          2,
-          6
-        ],
-        "small": [
-          160,
-          181
-        ]
-      },
-      {
-        "team": "Akademia TKF",
-        "played": 3,
-        "wins": 0,
-        "points": 0,
-        "sets": [
-          0,
-          6
-        ],
-        "small": [
-          101,
-          150
-        ]
-      }
-    ],
-    "women": [
-      {
-        "team": "RS Gold Team Sieniawa",
-        "played": 1,
-        "wins": 1,
-        "points": 3,
-        "sets": [
-          2,
-          0
-        ],
-        "small": [
-          50,
-          6
-        ]
-      },
-      {
-        "team": "Same ASSY",
-        "played": 1,
-        "wins": 1,
-        "points": 3,
-        "sets": [
-          2,
-          0
-        ],
-        "small": [
-          50,
-          30
-        ]
-      },
-      {
-        "team": "Metafenki",
-        "played": 0,
-        "wins": 0,
-        "points": 0,
-        "sets": [
-          0,
-          0
-        ],
-        "small": [
-          0,
-          0
-        ]
-      },
-      {
-        "team": "Akademia TKF",
-        "played": 1,
-        "wins": 0,
-        "points": 0,
-        "sets": [
-          0,
-          2
-        ],
-        "small": [
-          30,
-          50
-        ]
-      },
-      {
-        "team": "Akademia TKF II",
-        "played": 1,
-        "wins": 0,
-        "points": 0,
-        "sets": [
-          0,
-          2
-        ],
-        "small": [
-          6,
-          50
-        ]
-      }
-    ]
-  },
-  "standings_after": {
     "men": [
       {
         "team": "Street Warriors",
@@ -803,17 +402,261 @@
       }
     ]
   },
+  "standings_after": {
+    "men": [
+      {
+        "team": "Street Warriors",
+        "played": 5,
+        "wins": 5,
+        "points": 14,
+        "sets": [
+          10,
+          1
+        ],
+        "small": [
+          263,
+          200
+        ]
+      },
+      {
+        "team": "Sparta Wydrze",
+        "played": 5,
+        "wins": 4,
+        "points": 12,
+        "sets": [
+          9,
+          3
+        ],
+        "small": [
+          268,
+          229
+        ]
+      },
+      {
+        "team": "Pod Rozbrykanym Kucykiem",
+        "played": 5,
+        "wins": 4,
+        "points": 11,
+        "sets": [
+          9,
+          4
+        ],
+        "small": [
+          298,
+          249
+        ]
+      },
+      {
+        "team": "Orły",
+        "played": 5,
+        "wins": 3,
+        "points": 9,
+        "sets": [
+          7,
+          5
+        ],
+        "small": [
+          260,
+          221
+        ]
+      },
+      {
+        "team": "Zmarnowany Potencjał",
+        "played": 5,
+        "wins": 3,
+        "points": 9,
+        "sets": [
+          7,
+          5
+        ],
+        "small": [
+          238,
+          225
+        ]
+      },
+      {
+        "team": "Young Boys",
+        "played": 5,
+        "wins": 3,
+        "points": 9,
+        "sets": [
+          7,
+          5
+        ],
+        "small": [
+          238,
+          245
+        ]
+      },
+      {
+        "team": "„Na Ketonalu” Żołynia",
+        "played": 5,
+        "wins": 2,
+        "points": 6,
+        "sets": [
+          5,
+          7
+        ],
+        "small": [
+          228,
+          248
+        ]
+      },
+      {
+        "team": "Oldboys",
+        "played": 5,
+        "wins": 2,
+        "points": 6,
+        "sets": [
+          5,
+          7
+        ],
+        "small": [
+          249,
+          269
+        ]
+      },
+      {
+        "team": "NoName",
+        "played": 5,
+        "wins": 2,
+        "points": 5,
+        "sets": [
+          4,
+          7
+        ],
+        "small": [
+          246,
+          260
+        ]
+      },
+      {
+        "team": "Lucky Losers",
+        "played": 5,
+        "wins": 1,
+        "points": 6,
+        "sets": [
+          5,
+          8
+        ],
+        "small": [
+          264,
+          261
+        ]
+      },
+      {
+        "team": "Renga SST Sportur Gmina Łańcut",
+        "played": 5,
+        "wins": 1,
+        "points": 3,
+        "sets": [
+          2,
+          8
+        ],
+        "small": [
+          175,
+          233
+        ]
+      },
+      {
+        "team": "Akademia TKF",
+        "played": 5,
+        "wins": 0,
+        "points": 0,
+        "sets": [
+          0,
+          10
+        ],
+        "small": [
+          163,
+          250
+        ]
+      }
+    ],
+    "women": [
+      {
+        "team": "RS Gold Team Sieniawa",
+        "played": 3,
+        "wins": 3,
+        "points": 9,
+        "sets": [
+          6,
+          0
+        ],
+        "small": [
+          150,
+          30
+        ]
+      },
+      {
+        "team": "Metafenki",
+        "played": 1,
+        "wins": 1,
+        "points": 3,
+        "sets": [
+          2,
+          0
+        ],
+        "small": [
+          50,
+          22
+        ]
+      },
+      {
+        "team": "Same ASSY",
+        "played": 2,
+        "wins": 1,
+        "points": 3,
+        "sets": [
+          2,
+          2
+        ],
+        "small": [
+          62,
+          80
+        ]
+      },
+      {
+        "team": "Akademia TKF",
+        "played": 2,
+        "wins": 0,
+        "points": 0,
+        "sets": [
+          0,
+          4
+        ],
+        "small": [
+          42,
+          100
+        ]
+      },
+      {
+        "team": "Akademia TKF II",
+        "played": 2,
+        "wins": 0,
+        "points": 0,
+        "sets": [
+          0,
+          4
+        ],
+        "small": [
+          28,
+          100
+        ]
+      }
+    ]
+  },
   "table_verification": {
     "independent_controls": {
       "men": {
-        "finished_matches": 24,
-        "played_sum": 48,
-        "wins_sum": 24,
-        "points_sum": 72,
-        "sets_for_sum": 57,
-        "sets_against_sum": 57,
-        "small_for_sum": 2360,
-        "small_against_sum": 2360,
+        "finished_matches": 30,
+        "played_sum": 60,
+        "wins_sum": 30,
+        "points_sum": 90,
+        "sets_for_sum": 70,
+        "sets_against_sum": 70,
+        "small_for_sum": 2890,
+        "small_against_sum": 2890,
         "status": "passed"
       },
       "women": {
@@ -833,20 +676,5 @@
       "engine": "public/rules.js"
     },
     "rendered_table_confirmed": false
-  },
-  "roundInfo": {
-    "men": {
-      "5": {
-        "before": null,
-        "after": {
-          "entryTime": "09:30",
-          "breakBefore": {
-            "matchId": 28,
-            "title": "Przerwa w rozgrywkach RLS",
-            "text": "Po meczu o 14:00 na hali odbędzie się mecz II ligi podkarpackiej. Wznowienie RLS o 17:30."
-          }
-        }
-      }
-    }
   }
 }
