@@ -1,0 +1,194 @@
+{
+  "schema_version": "tkf.rls.match-update/v1",
+  "approval": {
+    "status": "approved",
+    "approved_at": "2026-12-20T23:01:30+01:00",
+    "scope": [
+      "M-27",
+      "M-30",
+      "M-29",
+      "M-25",
+      "M-26",
+      "M-28"
+    ]
+  },
+  "workbook": {
+    "input_sha256": "f28f749526d8b82413b75afd71d341f9688fb5bbccb229cc91bfadbe00889419",
+    "output_sha256": "d41cb328cebc8ac179859c536c0d2b98838d5c8ff6112a5813cda686bcd7e626"
+  },
+  "matches": [
+    {
+      "league": "men",
+      "match_id": "M-27",
+      "team_a": "Young Boys",
+      "team_b": "Pod Rozbrykanym Kucykiem",
+      "target_wins": 2,
+      "status": "Zakończony",
+      "score": [
+        0,
+        2
+      ],
+      "sets": [
+        [
+          18,
+          25
+        ],
+        [
+          11,
+          25
+        ]
+      ],
+      "source_sha256": [
+        "e5bcd73bb78f57265d0ad574f50b8243e510b07bb2c8d819233b40e8b2946abd"
+      ],
+      "notes": [
+        "IMG_3470.JPG",
+        "Potwierdzono 18:25 w pierwszym secie."
+      ]
+    },
+    {
+      "league": "men",
+      "match_id": "M-30",
+      "team_a": "NoName",
+      "team_b": "Street Warriors",
+      "target_wins": 2,
+      "status": "Zakończony",
+      "score": [
+        0,
+        2
+      ],
+      "sets": [
+        [
+          16,
+          25
+        ],
+        [
+          22,
+          25
+        ]
+      ],
+      "source_sha256": [
+        "45c97e81a68aa7c7d5da63bf8f22189b6c2616953f3e28e2b91932d7aa389671"
+      ],
+      "notes": [
+        "IMG_3471.JPG"
+      ]
+    },
+    {
+      "league": "men",
+      "match_id": "M-29",
+      "team_a": "Oldboys",
+      "team_b": "„Na Ketonalu” Żołynia",
+      "target_wins": 2,
+      "status": "Zakończony",
+      "score": [
+        0,
+        2
+      ],
+      "sets": [
+        [
+          17,
+          25
+        ],
+        [
+          22,
+          25
+        ]
+      ],
+      "source_sha256": [
+        "140ea991995a918903a72cb2db7ae3bcdde144426916bf00b82d7360bcff8424"
+      ],
+      "notes": [
+        "IMG_3473.JPG"
+      ]
+    },
+    {
+      "league": "men",
+      "match_id": "M-25",
+      "team_a": "Akademia TKF",
+      "team_b": "Lucky Losers",
+      "target_wins": 2,
+      "status": "Zakończony",
+      "score": [
+        0,
+        2
+      ],
+      "sets": [
+        [
+          8,
+          25
+        ],
+        [
+          20,
+          25
+        ]
+      ],
+      "source_sha256": [
+        "74c6fcacbe14d66c1d138467e22e74b25f8c0eb88d3a4ee4e3e5173d09f5b325"
+      ],
+      "notes": [
+        "IMG_3474.JPG"
+      ]
+    },
+    {
+      "league": "men",
+      "match_id": "M-26",
+      "team_a": "Renga SST Sportur Gmina Łańcut",
+      "team_b": "Zmarnowany Potencjał",
+      "target_wins": 2,
+      "status": "Zakończony",
+      "score": [
+        0,
+        2
+      ],
+      "sets": [
+        [
+          13,
+          25
+        ],
+        [
+          14,
+          25
+        ]
+      ],
+      "source_sha256": [
+        "d5948231c72c683b7acbe458123e28a5b576028fb584b9925469a32a90bbd5d3"
+      ],
+      "notes": [
+        "IMG_3475.JPG"
+      ]
+    },
+    {
+      "league": "men",
+      "match_id": "M-28",
+      "team_a": "Orły",
+      "team_b": "Sparta Wydrze",
+      "target_wins": 2,
+      "status": "Zakończony",
+      "score": [
+        1,
+        2
+      ],
+      "sets": [
+        [
+          25,
+          18
+        ],
+        [
+          23,
+          25
+        ],
+        [
+          13,
+          15
+        ]
+      ],
+      "source_sha256": [
+        "84e148ff4c48787d487cb36af0a3c5865975c04228b58064e1113f7a3a6d075d"
+      ],
+      "notes": [
+        "IMG_3469.JPG"
+      ]
+    }
+  ]
+}
