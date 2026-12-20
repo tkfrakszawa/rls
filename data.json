@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:10:53.266927+00:00",
+  "updated": "2026-12-20T22:10:44.552546+00:00",
   "men": [
     {
       "id": 13,
@@ -596,8 +596,21 @@
       "order": 4,
       "a": "Akademia TKF",
       "b": "Lucky Losers",
-      "score": null,
-      "time": "13:00"
+      "score": [
+        0,
+        2
+      ],
+      "time": "13:00",
+      "sets": [
+        [
+          8,
+          25
+        ],
+        [
+          20,
+          25
+        ]
+      ]
     },
     {
       "id": 26,
@@ -606,8 +619,21 @@
       "order": 5,
       "a": "Renga SST Sportur Gmina Łańcut",
       "b": "Zmarnowany Potencjał",
-      "score": null,
-      "time": "14:00"
+      "score": [
+        0,
+        2
+      ],
+      "time": "14:00",
+      "sets": [
+        [
+          13,
+          25
+        ],
+        [
+          14,
+          25
+        ]
+      ]
     },
     {
       "id": 27,
@@ -616,8 +642,21 @@
       "order": 1,
       "a": "Young Boys",
       "b": "Pod Rozbrykanym Kucykiem",
-      "score": null,
-      "time": "10:00"
+      "score": [
+        0,
+        2
+      ],
+      "time": "10:00",
+      "sets": [
+        [
+          18,
+          25
+        ],
+        [
+          11,
+          25
+        ]
+      ]
     },
     {
       "id": 28,
@@ -626,8 +665,25 @@
       "order": 6,
       "a": "Orły",
       "b": "Sparta Wydrze",
-      "score": null,
-      "time": "17:30"
+      "score": [
+        1,
+        2
+      ],
+      "time": "17:30",
+      "sets": [
+        [
+          25,
+          18
+        ],
+        [
+          23,
+          25
+        ],
+        [
+          13,
+          15
+        ]
+      ]
     },
     {
       "id": 29,
@@ -636,8 +692,21 @@
       "order": 3,
       "a": "Oldboys",
       "b": "„Na Ketonalu” Żołynia",
-      "score": null,
-      "time": "12:00"
+      "score": [
+        0,
+        2
+      ],
+      "time": "12:00",
+      "sets": [
+        [
+          17,
+          25
+        ],
+        [
+          22,
+          25
+        ]
+      ]
     },
     {
       "id": 30,
@@ -646,8 +715,21 @@
       "order": 2,
       "a": "NoName",
       "b": "Street Warriors",
-      "score": null,
-      "time": "11:00"
+      "score": [
+        0,
+        2
+      ],
+      "time": "11:00",
+      "sets": [
+        [
+          16,
+          25
+        ],
+        [
+          22,
+          25
+        ]
+      ]
     },
     {
       "id": 9,
